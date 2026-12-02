@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "cziZKJLV/DU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ghanshyam.AANJANEY\\Documents\\adempiere\\csharp\\tools\\ADempiere.DomainGenerator\\ADempiere.DomainGenerator.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ghanshyam.AANJANEY\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\ghanshyam.AANJANEY\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.0\\microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\ghanshyam.AANJANEY\\.nuget\\packages\\npgsql\\8.0.6\\npgsql.8.0.6.nupkg.sha512"
+  ],
+  "logs": []
+}
