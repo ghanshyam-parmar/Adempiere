@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <PackageReference Include="Npgsql" Version="8.0.6" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Adempiere</RootNamespace>
+    <AssemblyName>ADempiere.Core</AssemblyName>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+  <!-- The org.compiere.acct closure (MAccount <-> MAcctSchema <-> MAcctSchemaElement/Default) is staged here until the
+       whole closure is ported; the exclusion is removed when it is complete. -->
+  <ItemGroup>
+    <Compile Remove="Compiere\Model\Acct\Core\**\*.cs" />
+  </ItemGroup>
+</Project>
